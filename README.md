@@ -8,7 +8,8 @@ More will only be added if either:
 - I decide to add support for a mod I wanna play with in MP
 - You join my discord and request support under Mods in #wreckms
 
-(https://discord.com/invite/HjKjqpMm73)
+Discord: https://discord.com/invite/HjKjqpMm73
+
 Development is also made completely without AI, because I hate it, so it can and most likely will be slow.
 
 ## Currently supported mods (ABC):
